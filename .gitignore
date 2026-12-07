@@ -1,0 +1,40 @@
+# MATLAB temporary and backup files
+*.asv
+*.m~
+*.autosave
+*.slx.autosave
+*.mdl.autosave
+*.bak
+*.tmp
+
+# Simulink cache and generated code
+*.slxc
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+*_rtw/
+codegen/
+sccprj/
+
+# Compiled MATLAB files
+*.mex*
+
+# Generated simulation logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Office files
+~$*
+
+# Compressed archives
+*.zip
+*.rar
+*.7z
